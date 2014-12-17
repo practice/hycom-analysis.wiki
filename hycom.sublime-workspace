@@ -1,0 +1,251 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+		]
+	},
+	"buffers":
+	[
+		{
+			"contents": "HYCOM 데이터를 분석하면서 기록한 것들입니다.\n\nMT[0]=40909 Date[0]=20130101\nMT[0]=40909 Date[0]=20130101\n\nDepth[0]=0\n....\nDepth[32]=5500\n\nY[0]=1 X[0]=1 Latitude[0]=-78.64\nY[3297]=3298 X[4499]=4500 Latitude[14840999]=47.0419\n\nY[0]=1 X[0]=1 Longitude[0]=74.16\nY[3297]=3298 X[4499]=4500 Longitude[14840999]=794.12\n\nMT[0]=40909\nMT[0]=40909\n\nX[0]=1\nX[4499]=4500\n\nY[0]=1\nY[3297]=3298\n\nMT[0]=40909 Depth[0]=0 Y[0]=1 X[0]=1 temperature[0]=_\nMT[0]=40909 Depth[32]=5500 Y[3297]=3298 X[4499]=4500 temperature[489752999]=_\n\nProcess finished with exit code 0\n\nDepth[0]=0,\nDepth[4]=50,\nDepth[6]=100\n\nlat > 24.375 && lat < 46.125\nlng > 118.875 && lng < 140.125\n\nhttp://tds.hycom.org/thredds/dodsC/datasets/GLBa0.08/expt_91.1/2014/temp/archv.2014_095_00_3zt.nc.html\n\nMT: 0:1:0\nDepth: 0:2:6\nY: 1819:1:2155 —> 0-336\nX: 559:1:824 —> 0-265\n\n'시작값:step:종료값’의 의미인 듯.\n\n",
+			"file": "Home.md",
+			"file_size": 61,
+			"file_write_time": 130632645080000000,
+			"settings":
+			{
+				"buffer_size": 827,
+				"line_ending": "Unix"
+			}
+		},
+		{
+			"file": "hycom.sublime-project",
+			"settings":
+			{
+				"buffer_size": 160,
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"command_palette":
+	{
+		"height": 27.0,
+		"selected_items":
+		[
+			[
+				"file",
+				"View: Toggle Open Files in Side Bar"
+			]
+		],
+		"width": 392.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/Users/shawn/repo/git/hycom-analysis.wiki"
+	],
+	"file_history":
+	[
+		"/Users/shawn/repo/git/hycom-analysis.wiki/Home.sublime-project",
+		"/Users/shawn/temp/hycom/2013_001.rough",
+		"/Users/shawn/Downloads/2013_2_일별조업척수.csv",
+		"/Users/shawn/repo/works/해양자료,검조소,등대/대해구별,일별 (오징어) - 조업척수,어획량(2013).csv",
+		"/Users/shawn/Downloads/Horstmann C.S. - Scala for the impatient - 2012/code/ch02/sec12/repl-session.scala",
+		"/Users/shawn/apps/scala-2.10.2/doc/README",
+		"/Users/shawn/repo/works/해양자료,검조소,등대/201301.txt",
+		"/Users/shawn/Downloads/201301.txt",
+		"/Users/shawn/Desktop/2013-11-08.beast.mb",
+		"/Users/shawn/Downloads/meteocons-font/FONT/Font-face/stylesheet.css"
+	],
+	"find":
+	{
+		"height": 23.0
+	},
+	"find_in_files":
+	{
+		"height": 0.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"Long"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 1,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "Home.md",
+					"semi_transient": false,
+					"settings":
+					{
+						"buffer_size": 827,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								339,
+								339
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/Markdown/Markdown.tmLanguage"
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 1,
+					"type": "text"
+				},
+				{
+					"buffer": 1,
+					"file": "hycom.sublime-project",
+					"semi_transient": true,
+					"settings":
+					{
+						"buffer_size": 160,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								160,
+								160
+							]
+						],
+						"settings":
+						{
+							"syntax": "Packages/JavaScript/JSON.tmLanguage",
+							"translate_tabs_to_spaces": false
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 23.0
+	},
+	"input":
+	{
+		"height": 0.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"project": "hycom.sublime-project",
+	"replace":
+	{
+		"height": 42.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": true,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 204.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
